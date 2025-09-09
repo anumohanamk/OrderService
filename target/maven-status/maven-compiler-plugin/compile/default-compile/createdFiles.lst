@@ -1,0 +1,4 @@
+com/example/demo/controller/OrderServiceController.class
+com/example/demo/client/UserClient.class
+com/example/demo/client/UserServiceFallBack.class
+com/example/demo/OrderServiceApplication.class
